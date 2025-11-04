@@ -1,0 +1,89 @@
+.main-block {
+
+  margin-bottom: 100px;
+
+  @media (max-width: 1024px) {
+    margin-bottom: 80px;
+  }
+
+  @media (max-width: 768px) {
+    margin-bottom: 50px;
+  }
+
+  &__banner {
+    position: relative;
+    height: 411px;
+    margin-bottom: 40px;
+    background: url('../img/banner-1.jpg') no-repeat;
+    overflow: hidden;
+
+    @media (max-width: 1024px) {
+      max-height: 300px;
+      margin-bottom: 25px;
+    }
+
+    @media (max-width: 768px) {
+      min-height: 250px;
+    }
+  }
+
+  &__banner-bg {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+  }
+
+  &__banner-title {
+    @extend .pts;
+    position: absolute;
+    z-index: 1;
+    bottom: 80px;
+    right: 0;
+    text-shadow: 0 3px 1px rgba(0, 0, 0, 0.6);
+    color: #fff;
+    font-size: 32px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    line-height: 48px;
+    text-transform: uppercase;
+    max-width: 770px;
+    padding-right: 20px;
+
+    @media (max-width: 1280px) {
+      max-width: 660px;
+      line-height: 44px;
+      font-size: 28px;
+    }
+
+    @media (max-width: 1024px) {
+      max-width: 480px;
+      line-height: 35px;
+      font-size: 20px;
+      bottom: 50px;
+    }
+
+    @media (max-width: 768px) {
+      max-width: 380px;
+      text-align: left;
+      padding: 0 20px;
+    }
+  }
+
+  .text-block {text-align: center;}
+
+  &__text {
+    text-align: center;
+    max-width: 970px;
+    margin: 0 auto;
+  }
+
+  &__btn {
+    margin-top: 40px;
+
+    @media (max-width: 1024px) {
+      margin-top: 25px;
+    }
+  }
+}

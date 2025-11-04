@@ -1,0 +1,137 @@
+body {
+  font-family: "Montserrat", sans-serif;
+}
+
+.pts {
+  font-family: "PT Serif", sans-serif;
+}
+
+.container {
+  max-width: 1170px;
+  margin: 0 auto;
+  width: 100%;
+  overflow: hidden;
+  box-sizing: border-box;
+
+  @media (max-width: 1280px) {
+    max-width: 1000px;
+  }
+
+  @media (max-width: 1024px) {
+    max-width: 750px;
+  }
+
+  @media (max-width: 768px) {
+    max-width: none;
+    padding: 0 10px;
+  }
+
+}
+
+.title {
+  color: #3c3f3d;
+  font-size: 32px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  line-height: 48px;
+  text-transform: uppercase;
+  @extend .pts;
+
+  @media (max-width: 1024px) {
+    font-size: 28px;
+    line-height: 33px;
+  }
+
+  @media (max-width: 768px) {
+    font-size: 25px;
+  }
+}
+
+.text {
+  color: #646667;
+  font-size: 20px;
+  font-weight: 300;
+  line-height: 36px;
+
+  @media (max-width: 1280px) {
+    font-size: 18px;
+  }
+
+  @media (max-width: 1024px) {
+    font-size: 16px;
+    line-height: 24px;
+  }
+}
+
+.blue-bg {
+
+  position: relative;
+  overflow: hidden;
+
+  &:after {
+    content: '';
+    position: absolute;
+    rotate: 18deg;
+    width: 35%;
+    height: 130%;
+    left: -50px;
+    top: -95px;
+    background-image: linear-gradient(198deg, #007397 0%, rgba(0, 115, 151, 0) 100%);
+  }
+}
+
+.btn {
+  display: inline-block;
+  padding: 0 30px;
+  height: 56px;
+  line-height: 56px;
+  overflow: hidden;
+  background-color: #007397;
+  color: #fff;
+  font-size: 16px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  font-weight: 700;
+  position: relative;
+  min-width: 270px;
+  text-align: center;
+
+  @media (max-width: 1024px) {
+    font-size: 14px;
+  }
+
+  @media (max-width: 425px) {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    line-height: 18px;
+    font-size: 12px;
+  }
+
+  &:after {
+    content: '';
+    width: 0;
+    height: 100%;
+    left: 50%;
+    top: 0;
+    background-color: #00526b;
+    position: absolute;
+    transition: 0.6s;
+  }
+
+  span {
+    position: relative;
+    z-index: 2;
+  }
+
+  &:hover {
+
+    &:after {
+      left: 0;
+      width: 100%;
+    }
+  }
+}
+
+
+

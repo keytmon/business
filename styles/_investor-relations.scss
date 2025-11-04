@@ -1,0 +1,85 @@
+.investor-relations {
+
+  margin-bottom: 100px;
+
+  @media (max-width: 1024px) {
+    margin-bottom: 60px;
+  }
+
+  @media (max-width: 768px) {
+    margin-bottom: 50px;
+  }
+
+  &__title {
+    margin-bottom: 50px;
+
+    @media (max-width: 1024px) {
+      margin-bottom: 20px;
+    }
+  }
+
+  &__text {
+    max-width: 670px;
+    margin-bottom: 40px;
+
+    @media (max-width: 1024px) {
+      margin-bottom: 20px;
+    }
+  }
+
+  &__statistics {
+
+    margin-bottom: 55px;
+
+    @media (max-width: 1024px) {
+      margin-bottom: 20px;
+    }
+
+    @media (max-width: 768px) {
+      margin-bottom: 10px;
+    }
+  }
+  &__statistics-column {
+    display: flex;
+    justify-content: space-between;
+    flex:  0 1 auto;
+
+    @media (max-width: 768px) {
+      flex-wrap: wrap;
+      flex: 0 0 33.333%;
+      justify-content: space-around;
+    }
+  }
+
+  &__statistics-item {
+    text-align: center;
+
+    @media (max-width: 1024px) {
+      margin: 0 10px 20px;
+    }
+  }
+
+  &__statistics-item-value {
+    color: #007397;
+    font-size: 54px;
+    text-transform: uppercase;
+    margin-bottom: 7px;
+    @extend .pts;
+
+    @media (max-width: 1024px) {
+      font-size: 40px;
+      margin-bottom: 5px;
+    }
+  }
+
+  &__statistics-item-text {
+    color: #aec3d4;
+    font-size: 16px;
+    line-height: 32px;
+
+    @media (max-width: 1024px) {
+      font-size: 14px;
+    }
+  }
+}
+
